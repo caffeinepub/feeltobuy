@@ -1,0 +1,157 @@
+{
+  "kind": "build_request",
+  "title": "Create Shopify storefront website for Feeltobuy",
+  "projectName": "Feeltobuy Store",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a homepage with store branding for 'Feeltobuy', including a hero section, featured products area, and store navigation",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Homepage displays 'Feeltobuy' branding prominently",
+        "Hero section is visually engaging and includes call-to-action",
+        "Featured products section displays product cards",
+        "Navigation menu includes Home, Products, About, and Contact links"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a product catalog page that displays products in a grid layout with product images, names, prices, and 'Add to Cart' buttons",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Products are displayed in a responsive grid layout",
+        "Each product card shows image, name, price, and add to cart button",
+        "Grid adapts to different screen sizes (mobile, tablet, desktop)"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement backend product data model with fields for product name, description, price, image URL, stock quantity, and category",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Product type defined in Motoko with all required fields",
+        "CRUD operations available for managing products",
+        "Products can be queried by category and availability"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create shopping cart functionality allowing users to add products, update quantities, and view cart total",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can add products to cart from product pages",
+        "Cart displays all added items with quantities and prices",
+        "Users can update quantities or remove items from cart",
+        "Cart total is calculated and displayed accurately"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement checkout page with order summary and form for shipping details (name, address, email, phone)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Checkout page displays order summary with all cart items",
+        "Form collects shipping information with validation",
+        "Order total includes product prices",
+        "User can review order before submission"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create backend order management system to store and retrieve customer orders with order status tracking",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Orders are persisted with customer details and purchased items",
+        "Each order has a unique ID and timestamp",
+        "Order status can be tracked (pending, processing, shipped, delivered)",
+        "Orders can be queried by customer or status"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Design a creative, modern e-commerce visual theme with a cohesive color palette, typography, and layout style that feels professional and trustworthy for an online store",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visual theme is modern and appropriate for e-commerce",
+        "Color scheme is cohesive and not blue/purple unless specified",
+        "Typography is readable and professional",
+        "Layout patterns are consistent across all pages",
+        "Design conveys trust and quality for online shopping"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Render the generated store hero background image and product placeholder images as static assets from frontend/public/assets/generated",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero background image is loaded from static assets directory",
+        "Product placeholder images are loaded from static assets directory",
+        "Images display correctly across different devices and screen sizes"
+      ]
+    }
+  ],
+  "constraints": [
+    "Backend must use single-actor Motoko architecture",
+    "Frontend must use React with TypeScript, Tailwind CSS, and React Query",
+    "Do not modify files in frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or frontend/src/components/ui"
+  ],
+  "nonGoals": [
+    "Integration with actual Shopify API or external Shopify store",
+    "Payment gateway integration (Stripe or other payment processors)",
+    "Real-time inventory synchronization with external systems",
+    "User authentication beyond Internet Identity",
+    "Email notifications for orders",
+    "Advanced SEO optimization or analytics"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Modern e-commerce hero background image with shopping theme, warm and inviting atmosphere (hero-background.dim_1920x600.png)",
+      "Product placeholder image for general merchandise, clean white background (product-placeholder-1.dim_400x400.png)",
+      "Product placeholder image for apparel items, neutral background (product-placeholder-2.dim_400x400.png)",
+      "Product placeholder image for accessories, minimal style (product-placeholder-3.dim_400x400.png)",
+      "Feeltobuy store logo, modern and professional design (feeltobuy-logo.dim_200x200.png)"
+    ],
+    "edits": []
+  }
+}

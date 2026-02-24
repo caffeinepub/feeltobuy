@@ -1,0 +1,20 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining all routes (home, products, cart, checkout, order confirmation) and a shared layout with Header and Footer.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including fetching products, managing cart, placing orders, and retrieving order details.",
+  "frontend/src/hooks/useCart.ts": "Custom hook that combines cart data with product information, calculates totals, and provides formatted cart items with full product details.",
+  "frontend/src/components/layout/Header.tsx": "Responsive header component with Feeltobuy branding, navigation menu, cart button with item count badge, and mobile menu toggle.",
+  "frontend/src/components/layout/Footer.tsx": "Footer component with company information, quick links, contact details, and attribution to caffeine.ai with UTM tracking.",
+  "frontend/src/components/home/HeroSection.tsx": "Hero section with background image, headline, tagline, and call-to-action button that navigates to the products page.",
+  "frontend/src/components/home/FeaturedProducts.tsx": "Displays the first 6 products from the backend in a responsive grid with loading skeletons.",
+  "frontend/src/components/product/ProductCard.tsx": "Reusable product card showing image with fallback to placeholder, name, description, price, stock status, and add-to-cart button with success feedback.",
+  "frontend/src/components/cart/CartItem.tsx": "Cart item component with product image, name, price, quantity controls (increment/decrement), remove button, and item total calculation.",
+  "frontend/src/components/checkout/OrderSummary.tsx": "Order summary card displaying all cart items with quantities and prices, plus the total amount.",
+  "frontend/src/components/checkout/ShippingForm.tsx": "Shipping information form with validation for name, email, phone, address, city, and ZIP code fields.",
+  "frontend/src/pages/HomePage.tsx": "Homepage composing HeroSection and FeaturedProducts components.",
+  "frontend/src/pages/ProductsPage.tsx": "Products catalog page displaying all products in a responsive grid with loading states.",
+  "frontend/src/pages/CartPage.tsx": "Shopping cart page showing cart items, order summary, and checkout/continue shopping buttons with empty state handling.",
+  "frontend/src/pages/CheckoutPage.tsx": "Checkout page with shipping form and order summary, handles order placement and redirects to confirmation page.",
+  "frontend/src/pages/OrderConfirmationPage.tsx": "Order confirmation page displaying success message, order ID, status, and total with navigation options.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring warm orange/amber accent colors (avoiding blue/purple), neutral grays, and both light and dark mode support.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with Inter font family, custom shadows, and design tokens mapped to CSS variables."
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "A website for a Shopify store called Feeltobuy",
+  "architectural_notes": [
+    "Website integration with Shopify store"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Modern e-commerce hero background image with shopping theme, warm and inviting atmosphere (hero-background.dim_1920x600.png)\n- Product placeholder image for general merchandise, clean white background (product-placeholder-1.dim_400x400.png)\n- Product placeholder image for apparel items, neutral background (product-placeholder-2.dim_400x400.png)\n- Product placeholder image for accessories, minimal style (product-placeholder-3.dim_400x400.png)\n- Feeltobuy store logo, modern and professional design (feeltobuy-logo.dim_200x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-homepage-with-store-branding-for-feeltobuy-including-a-hero-section-featured-products-area-and-store-navigation",
+      "title": "Create a homepage with store branding for 'Feeltobuy', including a hero section, featured products area, and store navigation",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-product-catalog-page-that-displays-products-in-a-grid-layout-with-product-images-names-prices-and-add-to-cart-buttons",
+      "title": "Create a product catalog page that displays products in a grid layout with product images, names, prices, and 'Add to Cart' buttons",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-shopping-cart-functionality-allowing-users-to-add-products-update-quantities-and-view-cart-total",
+      "title": "Create shopping cart functionality allowing users to add products, update quantities, and view cart total",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-checkout-page-with-order-summary-and-form-for-shipping-details-name-address-email-phone",
+      "title": "Implement checkout page with order summary and form for shipping details (name, address, email, phone)",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-creative-modern-e-commerce-visual-theme-with-a-cohesive-color-palette-typography-and-layout-style-that-feels-professional-and-trustworthy-for-an-online-store",
+      "title": "Design a creative, modern e-commerce visual theme with a cohesive color palette, typography, and layout style that feels professional and trustworthy for an online store",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-generated-store-hero-background-image-and-product-placeholder-images-as-static-assets-from-frontend-public-assets-generated",
+      "title": "Render the generated store hero background image and product placeholder images as static assets from frontend/public/assets/generated",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create website for Shopify store",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Implement backend product data model with fields for product name, description, price, image URL, stock quantity, and category",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Create backend order management system to store and retrieve customer orders with order status tracking",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Feeltobuy",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

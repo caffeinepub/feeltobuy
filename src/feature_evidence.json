@@ -1,0 +1,131 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-homepage-with-store-branding-for-feeltobuy-including-a-hero-section-featured-products-area-and-store-navigation",
+      "featureTitle": "Create a homepage with store branding for 'Feeltobuy', including a hero section, featured products area, and store navigation",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/home/FeaturedProducts.tsx",
+        "frontend/src/components/home/HeroSection.tsx",
+        "frontend/src/components/layout/Header.tsx",
+        "frontend/src/components/product/ProductCard.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-product-catalog-page-that-displays-products-in-a-grid-layout-with-product-images-names-prices-and-add-to-cart-buttons",
+      "featureTitle": "Create a product catalog page that displays products in a grid layout with product images, names, prices, and 'Add to Cart' buttons",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/ProductsPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-shopping-cart-functionality-allowing-users-to-add-products-update-quantities-and-view-cart-total",
+      "featureTitle": "Create shopping cart functionality allowing users to add products, update quantities, and view cart total",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/cart/CartItem.tsx",
+        "frontend/src/components/layout/Header.tsx",
+        "frontend/src/components/product/ProductCard.tsx",
+        "frontend/src/hooks/useCart.ts",
+        "frontend/src/pages/CartPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-checkout-page-with-order-summary-and-form-for-shipping-details-name-address-email-phone",
+      "featureTitle": "Implement checkout page with order summary and form for shipping details (name, address, email, phone)",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/checkout/OrderSummary.tsx",
+        "frontend/src/components/checkout/ShippingForm.tsx",
+        "frontend/src/pages/CartPage.tsx",
+        "frontend/src/pages/CheckoutPage.tsx",
+        "frontend/src/pages/OrderConfirmationPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-creative-modern-e-commerce-visual-theme-with-a-cohesive-color-palette-typography-and-layout-style-that-feels-professional-and-trustworthy-for-an-online-store",
+      "featureTitle": "Design a creative, modern e-commerce visual theme with a cohesive color palette, typography, and layout style that feels professional and trustworthy for an online store",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-the-generated-store-hero-background-image-and-product-placeholder-images-as-static-assets-from-frontend-public-assets-generated",
+      "featureTitle": "Render the generated store hero background image and product placeholder images as static assets from frontend/public/assets/generated",
+      "files": [
+        "frontend/src/components/home/HeroSection.tsx",
+        "frontend/src/components/product/ProductCard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
